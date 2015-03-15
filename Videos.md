@@ -6,3 +6,10 @@
 
 ## Área de técnico
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/fm8kmtnkC_Y/0.jpg)](http://www.youtube.com/watch?v=fm8kmtnkC_Y)
+
+## Recepcionista
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/g6mdl6Bt-Us/0.jpg)](http://www.youtube.com/watch?v=g6mdl6Bt-Us)
+
+## Configuración
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/fm8kmtnkC_Y/0.jpg)](http://www.youtube.com/watch?v=fm8kmtnkC_Y)
+
