@@ -1,5 +1,5 @@
 = Introducción =
-El contenido de está Wiki será toda la información importante referente a el Proyecto Sistema Ingregral de Gestión de Servicio Técnico" SIGSET 
+El contenido de está Wiki será toda la información importante referente a el Proyecto "Sistema Integral de Gestión de Servicio Técnico" SIGSET 
 
 *[[Gestión de servicio técnico electrónico]]
 *[[Requerimientos]]
